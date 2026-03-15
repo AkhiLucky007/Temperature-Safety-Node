@@ -1,0 +1,24 @@
+# Temperature Dashboard Configuration
+
+serial:
+  port: "COM3"
+  baudrate: 115200
+  timeout: 1.0
+
+wifi:
+  host: "192.168.1.100"
+  port: 8080
+
+temperature:
+  min_range: -20.0
+  max_range: 100.0
+  alert_threshold: 45.0     # Above this: beep + red CSV rows
+  plot_history_seconds: 12
+
+ui:
+  update_rate_ms: 100       # 10 Hz
+  theme: "light_industrial"
+
+simulator:
+  enabled: true
+  update_rate_ms: 500       # New temp every 0.5s

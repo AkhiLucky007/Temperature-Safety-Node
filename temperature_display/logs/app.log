@@ -1,0 +1,30 @@
+2026-02-10 18:03:00,654 [INFO] __main__: Starting Temperature Dashboard
+2026-02-10 18:03:00,746 [INFO] ui.main_window: MainWindow ready
+2026-02-10 18:03:00,752 [INFO] comms.data_simulator: Temperature simulator started
+2026-02-10 18:03:01,753 [INFO] __main__: Window displayed
+2026-02-10 18:03:18,288 [INFO] ui.main_window: Recording started: recordings\temp_log_20260210_180318.csv
+2026-02-10 18:03:21,613 [INFO] ui.main_window: Recording stopped: recordings\temp_log_20260210_180318.csv
+2026-02-10 18:05:31,440 [INFO] __main__: Starting Temperature Dashboard
+2026-02-10 18:05:31,536 [INFO] ui.main_window: MainWindow ready
+2026-02-10 18:05:31,543 [INFO] comms.data_simulator: Temperature simulator started
+2026-02-10 18:05:32,595 [INFO] __main__: Window displayed
+2026-02-10 18:06:07,932 [INFO] ui.main_window: Recording started: recordings\temp_log_20260210_180607.csv
+2026-02-10 18:06:24,022 [INFO] ui.main_window: Recording stopped: recordings\temp_log_20260210_180607.csv
+2026-02-10 18:07:01,321 [INFO] __main__: Starting Temperature Dashboard
+2026-02-10 18:07:01,405 [INFO] ui.main_window: MainWindow ready
+2026-02-10 18:07:01,411 [INFO] comms.data_simulator: Temperature simulator started
+2026-02-10 18:07:02,009 [INFO] __main__: Window displayed
+2026-02-10 18:07:15,618 [INFO] ui.main_window: Recording started: recordings\temp_log_20260210_180715.csv
+2026-02-10 18:07:31,268 [INFO] ui.main_window: Recording stopped: recordings\temp_log_20260210_180715.csv
+2026-02-12 10:37:18,663 [INFO] __main__: Starting Temperature Dashboard
+2026-02-12 10:37:18,779 [INFO] ui.main_window: MainWindow ready
+2026-02-12 10:37:18,785 [INFO] comms.data_simulator: Temperature simulator started
+2026-02-12 10:37:19,959 [INFO] __main__: Window displayed
+2026-02-12 10:37:25,844 [INFO] ui.main_window: Recording started: recordings\temp_log_20260212_103725.xlsx
+2026-02-12 10:37:38,378 [INFO] ui.main_window: Recording stopped: recordings\temp_log_20260212_103725.xlsx
+2026-02-12 10:39:30,567 [INFO] __main__: Starting Temperature Dashboard
+2026-02-12 10:39:30,672 [INFO] ui.main_window: MainWindow ready
+2026-02-12 10:39:30,678 [INFO] comms.data_simulator: Temperature simulator started
+2026-02-12 10:39:31,678 [INFO] __main__: Window displayed
+2026-02-12 10:39:36,774 [INFO] ui.main_window: Recording started: recordings\temp_log_20260212_103936.xlsx
+2026-02-12 10:39:47,757 [INFO] ui.main_window: Recording stopped: recordings\temp_log_20260212_103936.xlsx
